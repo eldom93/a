@@ -12,12 +12,10 @@ What is ready
    After Latchaw confirms a date/time: fill the blanks, then e-file as its own lead document.
    Filing code: Notice of Hearing (or Notice). eFile and Serve.
 
-3. Proposed_Order_on_Motion_for_New_Trial.pdf
-   After the Latchaw email / when a hearing is being set, e-file this as a Proposed Order into 25-12729-393
-   OR present it at the hearing if coordinator/clerk says present in person.
-   Filing code: Proposed Order (or Order) if that code appears.
-   eFile and Serve. Same service contacts. Waiver. Public / does not contain sensitive data.
-   File as its own lead document. Do not attach it to a fee-bearing motion.
+3. Proposed_Order_on_Motion_for_New_Trial.pdf — SUBMITTED Fri Dec 11, 2026 ~3:59 PM CT
+   Envelope #123537692 into 25-12729-393. Filing code: Proposed Order. eFile and Serve. Public.
+   Watch Filing History until status = Accepted (submitted ≠ accepted yet).
+   Keep a copy; bring stamped copy to the hearing if needed.
 
 4. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
    Sign the last page (type Nyera Eldomiaty).
