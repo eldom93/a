@@ -29,10 +29,12 @@ DIVORCE / PROPERTY — 25-12729-393 (cat, clothes, furniture, belongings)
 
 Also call District Clerk (940) 349-2200: certified decree + motion status.
 
-WORKPLACE HARASSMENT — separate (Subway / Bernardo)
-7. WORKPLACE_HARASSMENT_COMPLAINT.txt
-   Send HR/owner email first. Then TWC Civil Rights / EEOC if needed.
-   Do not put this in the divorce e-file.
+WORKPLACE — separate folder workplace/ (not divorce e-file)
+7. workplace/SUBWAY_SEXUAL_HARASSMENT_COMPLAINT.txt
+   Bernardo sexual harassment — send to Subway HR/owner; then TWC/EEOC if needed.
+8. workplace/ZIO_HARASSMENT_AND_MISMANAGEMENT_COMPLAINT.txt
+   ZIO AT MCDERMOTT LLC — fill ZIO harassment blanks; mismanagement/payroll ready; send to ZIO HR/owner.
+   Do not put either in the divorce e-file.
 
 HARD_TRUTH_STATUS.txt = full status of every open matter.
 
