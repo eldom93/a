@@ -1,36 +1,51 @@
+SEE FILE_NOW.txt — send Latchaw .eml today, then e-file Proposed Order.
+Do not refile Motion (Envelope 122486990).
+
 What is ready
+
+DIVORCE / PROPERTY — 25-12729-393 (cat, clothes, furniture, belongings)
 1. EMAIL_TO_LATCHAW_hearing-request.txt
-   Send tomorrow from eldomiatyn@yahoo.com.
+   Send from eldomiatyn@yahoo.com.
    To: Baylee.Latchaw@dentoncounty.gov
    Cc: andysoh480@gmail.com
-   Do not add another message to Andrew.
+   Court rule requires that Cc. It is notice, not a conversation.
+   Do not add another message beyond that required Cc.
 
-2. Proposed_Order_on_Motion_for_New_Trial.pdf
-   After the Latchaw email, e-file this as a Proposed Order into 25-12729-393.
-   Filing code: Proposed Order (or Order) if that code appears.
-   eFile and Serve. Same service contacts. Waiver. Public / does not contain sensitive data.
-   Do not file it tonight.
+2. Notice_of_Hearing_Motion_for_New_Trial.pdf (and .txt)
+   After Latchaw confirms a date/time: fill the blanks, then e-file as its own lead document.
+   Filing code: Notice of Hearing (or Notice). eFile and Serve.
 
-3. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
-   Sign the last page (type Nyera Eldomiaty).
-   Keep A-1 through A-9 as the earlier photos.
-   Number IMG_0442 through IMG_0534 as A-10 and following, then the Nov 22 set, then folder 7, then New Folder With Items, then Archive.zip.
-   File as an exhibit only if Latchaw or the Court asks, or take it to the hearing.
-   Turn off the public iCloud photo link after the files are saved.
-   Claim the white GE washer, the white GE dryer, and both bidets.
-   Do not claim apartment stove, refrigerator, shower, tub, toilet bowls, or door hardware.
-   Do not group bathroom products as "makeup." Each bottle, tube, jar, case, and tool is listed.
+3. Proposed_Order_on_Motion_for_New_Trial.pdf
+   After the Latchaw email / when a hearing is being set, e-file as Proposed Order
+   OR present at the hearing if coordinator says present in person.
+   Filing code: Proposed Order (or Order). Own lead document.
 
-4. Already done — do not refile
-   File-stamped Motion_for_New_Trial_25-12729-393 (7).pdf
-   Envelope 122486990, accepted 11/16/2026 11:37 a.m. CST.
+4. Exhibit_A_Property_List.pdf
+   Sign last page (type Nyera Eldomiaty). Bring to hearing.
+
+5. Already done — do not refile
+   Motion for New Trial — Envelope 122486990, accepted 11/16/2026 11:37 a.m. CT.
+   Motion_for_New_Trial_DRAFT.txt/.pdf = hearing copy only.
+
+6. HEARING_TALKING_POINTS_new_trial.txt
+   What to say: property + cat + clothes + furniture + constable retrieval.
+
+Also call District Clerk (940) 349-2200: certified decree + motion status.
+
+WORKPLACE — separate folder workplace/ (not divorce e-file)
+7. workplace/SUBWAY_SEXUAL_HARASSMENT_COMPLAINT.txt
+   Bernardo sexual harassment + unpaid/missing overtime — fill OT blanks; send Subway HR; TWC wage claim if needed.
+8. workplace/ZIO_HARASSMENT_AND_MISMANAGEMENT_COMPLAINT.txt
+   ZIO AT MCDERMOTT LLC — NO PAY / blocked wages + mismanagement + harassment fill-in; TWC wage claim if needed.
+   Do not put either in the divorce e-file.
+
+HARD_TRUTH_STATUS.txt = full status of every open matter.
 
 Bring to the hearing
 - File-stamped motion
 - Proposed order
 - Exhibit A and numbered photos
 - October 16, 2026 decree, sections 7 and 8 marked
-- 2021 Travis County decree, property pages only (optional)
 
 Do not bring
 - Medical records

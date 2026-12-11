@@ -1,0 +1,71 @@
+FILE NOW — Motion for New Trial track (25-12729-393)
+====================================================
+Goal: get cat, clothes, furniture, belongings awarded + constable retrieval.
+Do NOT refile the Motion (Envelope 122486990 already accepted 11/16/2026).
+
+I (the agent) CANNOT log into Yahoo or eFileTexas from this cloud machine.
+You must hit Send / Submit. Everything below is ready.
+
+------------------------------------------------------------
+STEP 1 — SEND LATCHAW EMAIL (do this first — today)
+------------------------------------------------------------
+Option A (easiest):
+  Open hearing_packet/EMAIL_TO_LATCHAW_hearing-request.eml
+  in Yahoo / Mail / Apple Mail → Send.
+
+Option B (copy/paste):
+  From: eldomiatyn@yahoo.com
+  To:   Baylee.Latchaw@dentoncounty.gov
+  Cc:   andysoh480@gmail.com   ← required court notice, not a conversation
+  Subject + body: EMAIL_TO_LATCHAW_hearing-request.txt
+
+Do not add another personal message beyond that Cc.
+
+------------------------------------------------------------
+STEP 2 — E-FILE PROPOSED ORDER (eFileTexas — same day after email OK)
+------------------------------------------------------------
+1. Go to https://efile.txcourts.gov (or your eFileTexas login)
+2. File into existing case: 25-12729-393 (393rd District Court, Denton)
+3. Lead document: Proposed_Order_on_Motion_for_New_Trial.pdf
+4. Filing code: Proposed Order (or Order)
+5. eFile and Serve
+6. Same service contacts already on the case
+7. Waiver / Public / does not contain sensitive data
+8. Do NOT put your confidential address in the filing
+9. Own lead document — do not attach to a fee-bearing motion if avoidable
+
+------------------------------------------------------------
+STEP 3 — AFTER LATCHAW GIVES DATE/TIME
+------------------------------------------------------------
+1. Fill blanks in Notice_of_Hearing_Motion_for_New_Trial.pdf (or .txt)
+2. E-file as own lead document — filing code: Notice of Hearing (or Notice)
+3. eFile and Serve
+
+------------------------------------------------------------
+STEP 4 — EXHIBIT A
+------------------------------------------------------------
+1. Open Exhibit_A_Property_List.pdf
+2. Sign last page (type: Nyera Eldomiaty)
+3. Bring to hearing (file only if Court/Latchaw asks)
+
+------------------------------------------------------------
+STEP 5 — BRING TO HEARING
+------------------------------------------------------------
+- File-stamped Motion (Envelope 122486990)
+- Proposed Order
+- Signed Exhibit A + numbered photos
+- Oct 16, 2026 decree §§7–8 marked
+- HEARING_TALKING_POINTS_new_trial.txt
+
+Do NOT bring: medical, shelter, police, confidential address papers.
+
+------------------------------------------------------------
+ALREADY DONE
+------------------------------------------------------------
+Motion for New Trial filed & accepted — Envelope 122486990 (11/16/2026 11:37 a.m. CT).
+Do not refile Motion_for_New_Trial_DRAFT.*
+
+------------------------------------------------------------
+ALSO CALL
+------------------------------------------------------------
+Denton District Clerk (940) 349-2200 — certified final decree + motion status.

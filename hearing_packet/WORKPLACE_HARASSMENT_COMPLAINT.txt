@@ -1,0 +1,6 @@
+Moved / split. Use these instead:
+
+workplace/SUBWAY_SEXUAL_HARASSMENT_COMPLAINT.txt
+workplace/ZIO_HARASSMENT_AND_MISMANAGEMENT_COMPLAINT.txt
+
+See workplace/README.txt.
