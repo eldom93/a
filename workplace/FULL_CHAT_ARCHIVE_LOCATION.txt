@@ -5,22 +5,26 @@ FULL CHAT ARCHIVE — grabbed Dec 11, 2026
 
 On this machine:
 - /tmp/full_chat_archive_2026-12-11/
-- /tmp/full_chat_archive_2026-12-11.zip
+- /tmp/full_chat_archive_2026-12-11.zip (8.7MB)
 - /opt/cursor/artifacts/full_chat_archive_2026-12-11.zip
-- /opt/cursor/artifacts/full_chat_archive_2026-12-11/ (INDEX, MANIFEST, ALL_USER_MESSAGES, by_name)
+- /opt/cursor/artifacts/full_chat_archive_2026-12-11/INDEX.md
+- /opt/cursor/artifacts/full_chat_archive_2026-12-11/MANIFEST.json
+- /opt/cursor/artifacts/full_chat_archive_2026-12-11/ALL_USER_MESSAGES_VERBATIM.txt
+- /opt/cursor/artifacts/full_chat_archive_2026-12-11/README.txt
 
-Contents:
+Contents of archive:
 - INDEX.md — every chat link + sizes
 - MANIFEST.json — sha256 of each raw transcript
-- raw_transcripts/<bcId>/transcript.json — FULL raw JSON
-- by_name/*.txt — readable full dumps
-- ALL_USER_MESSAGES_VERBATIM.txt — every user message
+- raw_transcripts/<bcId>/transcript.json — FULL raw JSON (authoritative)
+- by_name/*.txt — readable full dumps (84 files)
+- ALL_USER_MESSAGES_VERBATIM.txt — every user message, no summarizing
 
 This chat: https://cursor.com/agents/bc-01a26530-4d3c-73d6-bd9d-6999d1b3c945
 Sibling filing chat: https://cursor.com/agents/bc-01a26531-60c6-77f5-96a9-e51593282413
 
-DO NOT upload this zip to public GitHub (personal/legal PII).
+DO NOT upload the zip/archive to public GitHub (personal/legal PII).
 
-ZIO missing pay still goes to:
-1) ZIO HR email (ZIO_HARASSMENT_AND_MISMANAGEMENT_COMPLAINT.txt)
-2) https://www.twc.texas.gov/programs/wage-and-hour
+ZIO missing pay:
+1) Email ZIO HR — workplace/ZIO_HARASSMENT_AND_MISMANAGEMENT_COMPLAINT.txt
+2) File TWC Wage Claim — https://www.twc.texas.gov/programs/wage-and-hour
+NOT Denton court. NOT Latchaw.
