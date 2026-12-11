@@ -512,8 +512,81 @@ def build_exhibit(path):
     pdf.output(path)
 
 
+
+def build_notice(path):
+    """Notice of Hearing — fill date/time after Latchaw confirms a setting."""
+    pdf = Doc(format="Letter")
+    pdf.alias_nb_pages()
+    pdf.set_auto_page_break(auto=True, margin=20)
+    pdf.add_page()
+    caption(pdf)
+    pdf.set_font("Times", "B", 12)
+    pdf.multi_cell(0, 6, "NOTICE OF HEARING", align="C")
+    pdf.ln(4)
+    body(
+        pdf,
+        "TO ALL PARTIES AND THEIR COUNSEL OF RECORD:",
+    )
+    body(
+        pdf,
+        "Please take notice that Petitioner's Motion for New Trial and to Modify, Correct, "
+        "or Reform the Decree, filed November 16, 2026 (envelope 122486990), is set for hearing "
+        "as follows:",
+    )
+    pdf.ln(2)
+    pdf.set_font("Times", "", 11)
+    for line in [
+        "Date:     _______________________________",
+        "Time:     _______________________________",
+        "Place:    393rd Judicial District Court, Denton County, Texas",
+        "          (or Zoom / remote, if the Court so directs)",
+        "Length:   30 minutes",
+    ]:
+        pdf.set_x(pdf.l_margin)
+        pdf.cell(0, 6, line, new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(4)
+    body(
+        pdf,
+        "The Court will consider reforming the Final Decree of Divorce signed October 16, 2026, "
+        "as to Petitioner's personal property remaining at Respondent's residence, as described "
+        "in Petitioner's Motion and Exhibit A, without reopening or setting aside the divorce "
+        "itself. Petitioner will present a Proposed Order.",
+    )
+    body(
+        pdf,
+        "Petitioner's residential address and telephone number are confidential and on file "
+        "with the District Clerk. Petitioner may be contacted only through email at "
+        "eldomiatyn@yahoo.com or through the District Clerk. Do not place Petitioner's address "
+        "or phone number on this Notice or on any related setting communication.",
+    )
+    pdf.ln(6)
+    pdf.set_font("Times", "", 11)
+    pdf.cell(0, 6, "Respectfully submitted,", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(10)
+    pdf.cell(0, 6, "_________________________________", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 6, "Nyera Eldomiaty, Petitioner, Pro Se", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 6, "eldomiatyn@yahoo.com", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 6, "Address and phone confidential, on file with the District Clerk", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(10)
+    pdf.set_font("Times", "B", 11)
+    pdf.cell(0, 6, "CERTIFICATE OF SERVICE", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(2)
+    body(
+        pdf,
+        "I certify that on _________________, 202___, a true and correct copy of this Notice "
+        "of Hearing was served through the e-file and serve system on all parties entitled to "
+        "service, including service to andysoh480@gmail.com.",
+    )
+    pdf.ln(8)
+    pdf.set_font("Times", "", 11)
+    pdf.cell(0, 6, "_________________________________", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 6, "Nyera Eldomiaty, Petitioner, Pro Se", new_x="LMARGIN", new_y="NEXT")
+    pdf.output(path)
+
+
 if __name__ == "__main__":
     build_motion(HERE / "Motion_for_New_Trial_DRAFT.pdf")
     build_order(HERE / "Proposed_Order_on_Motion_for_New_Trial.pdf")
     build_exhibit(HERE / "Exhibit_A_Property_List.pdf")
+    build_notice(HERE / "Notice_of_Hearing_Motion_for_New_Trial.pdf")
     print("ok")
