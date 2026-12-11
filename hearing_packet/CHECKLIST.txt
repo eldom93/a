@@ -6,14 +6,18 @@ What is ready
    Court rule requires that Cc. It is notice, not a conversation.
    Do not add another message beyond that required Cc.
 
-2. Proposed_Order_on_Motion_for_New_Trial.pdf
+2. Notice_of_Hearing_Motion_for_New_Trial.pdf (and .txt)
+   After Latchaw confirms a date/time: fill the blanks, then e-file as its own lead document.
+   Filing code: Notice of Hearing (or Notice). eFile and Serve.
+
+3. Proposed_Order_on_Motion_for_New_Trial.pdf
    After the Latchaw email / when a hearing is being set, e-file this as a Proposed Order into 25-12729-393
    OR present it at the hearing if coordinator/clerk says present in person.
    Filing code: Proposed Order (or Order) if that code appears.
    eFile and Serve. Same service contacts. Waiver. Public / does not contain sensitive data.
    File as its own lead document. Do not attach it to a fee-bearing motion.
 
-3. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
+4. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
    Sign the last page (type Nyera Eldomiaty).
    Keep A-1 through A-9 as the earlier photos.
    Number IMG_0442 through IMG_0534 as A-10 and following, then the Nov 22 set, then folder 7, then New Folder With Items, then Archive.zip.
@@ -23,11 +27,11 @@ What is ready
    Do not claim apartment stove, refrigerator, shower, tub, toilet bowls, or door hardware.
    Do not group bathroom products as "makeup." Each bottle, tube, jar, case, and tool is listed.
 
-4. Already done — do not refile
+5. Already done — do not refile
    File-stamped Motion_for_New_Trial_25-12729-393 (7).pdf
    Envelope 122486990, accepted 11/16/2026 11:37 a.m. CST.
 
-5. HARD_TRUTH_STATUS.txt
+6. HARD_TRUTH_STATUS.txt
    Straight status of every open matter. Read that before asking an AI to “catch you up.”
 
 Also call
