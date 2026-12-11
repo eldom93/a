@@ -2,11 +2,15 @@ What is ready
 1. EMAIL_TO_LATCHAW_hearing-request.txt — SENT (with required Cc)
    First send: Fri Dec 11, 2026, 1:25 PM CT (To Latchaw only).
    Resend with Cc: Fri Dec 11, 2026, 1:28 PM CT
-   From: eldomiatyn@yahoo.com
-   To: Baylee.Latchaw@dentoncounty.gov
-   Cc: andysoh480@gmail.com
-   Subject: 25-12729-393 — Petitioner's Motion for New Trial — request for hearing
-   Waiting on Latchaw for available dates. Do not send again unless she asks.
+   Latchaw replied 3:08 PM CT with available dates (20 min/side, in person).
+
+1b. EMAIL_CONFER_hearing-date.txt — SENT Fri Dec 11, 2026, 4:09 PM CT
+   To: andysoh480@gmail.com only (no Latchaw).
+   Proposed: January 14, 2027 at 9:00 a.m. (not Jan 13 9:00 — criminal conflict).
+   Waiting on confer reply.
+
+1c. EMAIL_TO_LATCHAW_confirm-date.txt — NOT YET
+   After confer reply: Reply all to Latchaw to lock the date, then e-file Notice.
 
 2. Notice_of_Hearing_Motion_for_New_Trial.pdf (and .txt)
    After Latchaw confirms a date/time: fill the blanks, then e-file as its own lead document.
