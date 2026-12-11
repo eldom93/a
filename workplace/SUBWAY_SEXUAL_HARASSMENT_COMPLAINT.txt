@@ -1,4 +1,4 @@
-SUBWAY — SEXUAL HARASSMENT COMPLAINT (send-ready)
+SUBWAY — SEXUAL HARASSMENT + UNPAID OVERTIME (send-ready)
 Separate from divorce filings. Separate from ZIO.
 
 Facts you already stated / texted
@@ -8,30 +8,42 @@ Facts you already stated / texted
 - When: on or about December 8, 2026
 - You told your manager you did not feel safe, were leaving, and would not work with him
 - Manager texts included “go now,” then “11 to 5,” then day off (“ok off”) — no written plan keeping you away from Bernardo
+- Overtime / extra hours you worked are gone from pay (not paid / removed / not showing)
+
+FILL IN overtime (needed for a wage claim):
+Dates / weeks unpaid OT: ________________________________________
+Hours of OT missing: ____________________________________________
+Hourly rate: ____________________________________________________
+Approximate $ owed: _____________________________________________
+How you know (timecards, schedules, texts, photos): ______________
 
 ---------------------------------------------------------------
-1) EMAIL / LETTER TO HR OR FRANCHISE OWNER — COPY AND SEND
+1) EMAIL TO HR / FRANCHISE OWNER — COPY AND SEND
 ---------------------------------------------------------------
-Subject: Formal complaint — workplace sexual harassment (Subway)
+Subject: Formal complaint — sexual harassment and unpaid overtime (Subway)
 
 Hi [HR name / Owner / HR Team],
 
-My name is Nyera Eldomiaty. I am filing a formal complaint of workplace sexual harassment.
+My name is Nyera Eldomiaty. I am filing a formal complaint of (1) workplace sexual harassment and (2) unpaid / missing overtime wages.
 
-What happened:
+A. Sexual harassment
 On or about December 8, 2026, while I was working at Subway, coworker Bernardo brushed up against me in a sexual and unwanted way. I did not consent to that contact. I felt unsafe and left the store.
 
-What I reported to my manager:
 That same day I texted my manager that Bernardo brushed up on me, that I did not feel safe, that I was leaving, and that I will not work with him. My manager did not address the sexual-harassment / safety concern in writing. The next communication was a schedule direction (“11 to 5”) with no plan that kept me away from Bernardo. I was later told I could be off that day.
 
-What I am asking for in writing:
-1. Document this formal sexual-harassment complaint.
-2. Investigate under your harassment policy.
-3. Confirm I will not be scheduled with Bernardo.
-4. Name my point of contact for this complaint.
-5. Confirm there will be no retaliation for reporting.
+B. Unpaid / missing overtime
+I worked overtime hours that are now gone from my pay — the overtime is missing and has not been paid. I am demanding payment of all unpaid overtime, straight time, and any other wages owed.
 
-I can provide screenshots of the manager texts.
+[Fill from above: dates, hours, rate, $ owed, and how I tracked them.]
+
+What I am asking for in writing:
+1. Document this sexual-harassment complaint and investigate under your policy.
+2. Confirm I will not be scheduled with Bernardo; name my point of contact; no retaliation.
+3. Produce my timecards / punch records / schedules for the periods at issue.
+4. Pay all missing overtime and other unpaid wages by [date — e.g. 14 days], with a written breakdown.
+5. Confirm how overtime is calculated at this store going forward.
+
+I can provide screenshots of the manager texts and any schedule / punch proof I have.
 
 Thank you,
 Nyera Eldomiaty
@@ -41,20 +53,21 @@ eldomiatyn@yahoo.com
 [Employee ID if you have one]
 
 ---------------------------------------------------------------
-2) IF THEY IGNORE YOU — FILE A CHARGE
+2) IF THEY IGNORE YOU — FILE CHARGES / WAGE CLAIM
 ---------------------------------------------------------------
-Texas Workforce Commission — Civil Rights Division
-https://www.twc.texas.gov/programs/civil-rights
+Sexual harassment:
+- TWC Civil Rights — https://www.twc.texas.gov/programs/civil-rights
+- EEOC — https://www.eeoc.gov/filing-charge-discrimination
 
-EEOC
-https://www.eeoc.gov/filing-charge-discrimination
-https://publicportal.eeoc.gov/
+Unpaid overtime / wages:
+- TWC Wage Claim — https://www.twc.texas.gov/programs/wage-and-hour
+- U.S. DOL Wage and Hour (FLSA overtime) — https://www.dol.gov/agencies/whd/contact/complaints
 
-Keep: manager text screenshots, schedules, any HR reply, pay stubs.
+Keep: manager texts, schedules, punch photos, pay stubs showing OT missing.
 
 ---------------------------------------------------------------
 DO NOT
 ---------------------------------------------------------------
 - Put this in the Denton divorce e-file or Latchaw email
-- Work a shift with Bernardo until you have written confirmation you will not be scheduled together
-- Wait on any court hearing to send this
+- Mix this into the ZIO complaint
+- Work with Bernardo until you have written confirmation you will not be scheduled together
