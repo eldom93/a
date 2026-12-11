@@ -8,7 +8,15 @@ What is ready
    Cc: andysoh480@gmail.com (formal case notice / service only — not a personal message).
    Do not add another message to Respondent.
 
-2. Proposed_Order_on_Motion_for_New_Trial.pdf
+2. Motion_for_New_Trial_DRAFT.pdf
+   Working draft / hearing copy only. Matches the Proposed Order.
+   The file-stamped motion (Envelope 122486990) is the filed original — do not refile
+   this draft unless the Court directs.
+
+2b. HEARING_TALKING_POINTS_new_trial.txt
+   Short script for the hearing. Property and retrieval only.
+
+2c. Proposed_Order_on_Motion_for_New_Trial.pdf
    After the Latchaw email, e-file this as a Proposed Order into 25-12729-393.
    Filing code: Proposed Order (or Order) if that code appears.
    eFile and Serve. Same service contacts. Waiver. Public / does not contain sensitive data.

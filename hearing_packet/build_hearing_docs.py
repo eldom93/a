@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Build proposed order and Exhibit A PDFs for 25-12729-393."""
+"""Build motion, proposed order, and Exhibit A PDFs for 25-12729-393."""
+
+from pathlib import Path
 
 from fpdf import FPDF
 
@@ -7,6 +9,7 @@ from exhibit_a_items import SECTIONS
 
 
 CAUSE = "NO. 25-12729-393"
+HERE = Path(__file__).resolve().parent
 
 
 class Doc(FPDF):
@@ -58,6 +61,137 @@ def bullet(pdf, text):
     pdf.cell(8, 5.5, "-")
     pdf.multi_cell(0, 5.5, text)
     pdf.set_x(pdf.l_margin)
+
+
+def build_motion(path):
+    """Working draft / hearing copy of Petitioner's Motion for New Trial.
+
+    The live file-stamped motion (Envelope 122486990) remains the filed
+    original. This draft matches the Proposed Order and is for the hearing
+    binder or re-filing only if the Court directs.
+    """
+    pdf = Doc(format="Letter")
+    pdf.alias_nb_pages()
+    pdf.set_auto_page_break(auto=True, margin=20)
+    pdf.add_page()
+    caption(pdf)
+    pdf.set_font("Times", "B", 12)
+    pdf.multi_cell(
+        0,
+        6,
+        "PETITIONER'S MOTION FOR NEW TRIAL\n"
+        "AND TO MODIFY, CORRECT, OR REFORM THE DECREE",
+        align="C",
+    )
+    pdf.ln(3)
+    body(
+        pdf,
+        "Petitioner, Nyera Eldomiaty, appearing pro se, moves the Court under "
+        "Texas Rules of Civil Procedure 320 and 329b, and under the Court's "
+        "authority to modify, correct, or reform its judgment, for a new trial "
+        "limited to the property division, or alternatively for an order "
+        "reforming the Final Decree of Divorce signed October 16, 2026, as "
+        "stated below.",
+    )
+    heading(pdf, "I. Background")
+    body(
+        pdf,
+        "1. This is a divorce case. The Court signed a Final Decree of Divorce "
+        "on October 16, 2026. The divorce itself and the safety and protective "
+        "provisions in that Decree should remain in effect.",
+    )
+    body(
+        pdf,
+        "2. Petitioner's clothing, furniture, household goods, personal effects, "
+        "cat and pet property, records and identity documents, electronics, and "
+        "other personal belongings remain at Respondent's residence or in "
+        "Respondent's possession, including property at 4400 Coney Island Drive, "
+        "Frisco, Texas 75036.",
+    )
+    body(
+        pdf,
+        "3. The October 16, 2026 Decree did not expressly award Petitioner those "
+        "belongings as her sole and separate property in a form that allows "
+        "lawful retrieval without personal contact with Respondent. Leaving that "
+        "property unawarded or unclear is not just and right.",
+    )
+    heading(pdf, "II. Grounds")
+    body(
+        pdf,
+        "4. A new trial limited to the property division, or reformation of the "
+        "Decree as to that property, is required because:",
+    )
+    for item in [
+        "the Decree failed to expressly divide and award Petitioner her separate "
+        "and personal property remaining at Respondent's residence;",
+        "Petitioner will be irreparably harmed if that property is sold, damaged, "
+        "discarded, or withheld;",
+        "reforming the property division does not require reopening the divorce "
+        "or disturbing safety orders already in the Decree;",
+        "retrieval must occur only through a constable, sheriff, civil standby, "
+        "licensed attorney, court-approved neutral, or other method approved in "
+        "writing by this Court, so Petitioner is not required to meet Respondent "
+        "or disclose Petitioner's location.",
+    ]:
+        bullet(pdf, item)
+    pdf.ln(1)
+    heading(pdf, "III. Relief requested")
+    body(
+        pdf,
+        "5. Petitioner asks the Court to GRANT this Motion in part and to enter "
+        "an order substantially in the form of the Proposed Order filed with or "
+        "after this Motion, including that:",
+    )
+    for item in [
+        "the divorce granted October 16, 2026 remains in effect and is not set aside;",
+        "Petitioner is awarded as her sole and separate property, and Respondent "
+        "is divested of, the property described in Exhibit A (including any "
+        "supplement filed before the hearing), and the categories stated in the "
+        "Proposed Order;",
+        "retrieval occurs only through law enforcement, a constable or sheriff, "
+        "civil standby, licensed attorney, court-approved neutral, or another "
+        "method approved in writing by this Court, with no requirement that "
+        "Petitioner meet Respondent or go to Respondent's residence;",
+        "Respondent shall not hide, damage, transfer, sell, or interfere with "
+        "property awarded to Petitioner, and shall make it available for "
+        "retrieval within fourteen (14) days of the Order or on the date set by "
+        "the civil-standby officer;",
+        "Petitioner's residential address, telephone number, workplace, and safe "
+        "location remain confidential;",
+        "no protective order, bond condition, or no-contact order is reduced or "
+        "replaced by the property order.",
+    ]:
+        bullet(pdf, item)
+    pdf.ln(1)
+    body(
+        pdf,
+        "6. Petitioner does not ask this Court to reopen the divorce, to place "
+        "medical or shelter records in the public file, or to require any "
+        "in-person exchange with Respondent.",
+    )
+    heading(pdf, "IV. Prayer")
+    body(
+        pdf,
+        "WHEREFORE, Petitioner prays that the Court grant this Motion in part; "
+        "reform the property division as stated in the Proposed Order and "
+        "Exhibit A; keep the divorce and all safety provisions in effect; and "
+        "grant such other relief to which Petitioner may be entitled.",
+    )
+    sign_block(pdf)
+    pdf.ln(8)
+    pdf.set_font("Times", "B", 11)
+    pdf.cell(0, 6, "CERTIFICATE OF SERVICE", new_x="LMARGIN", new_y="NEXT")
+    pdf.ln(2)
+    body(
+        pdf,
+        "I certify that a true copy of this Motion will be served on Respondent "
+        "through eFile and Serve (or as otherwise ordered) at the service "
+        "contacts on file for this cause.",
+    )
+    pdf.set_font("Times", "", 11)
+    pdf.cell(0, 6, "_________________________________", new_x="LMARGIN", new_y="NEXT")
+    pdf.cell(0, 6, "Nyera Eldomiaty, Petitioner, Pro Se", new_x="LMARGIN", new_y="NEXT")
+    pdf.output(path)
 
 
 def build_order(path):
@@ -379,6 +513,7 @@ def build_exhibit(path):
 
 
 if __name__ == "__main__":
-    build_order("/workspace/hearing_packet/Proposed_Order_on_Motion_for_New_Trial.pdf")
-    build_exhibit("/workspace/hearing_packet/Exhibit_A_Property_List.pdf")
+    build_motion(HERE / "Motion_for_New_Trial_DRAFT.pdf")
+    build_order(HERE / "Proposed_Order_on_Motion_for_New_Trial.pdf")
+    build_exhibit(HERE / "Exhibit_A_Property_List.pdf")
     print("ok")
