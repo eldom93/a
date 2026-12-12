@@ -32,11 +32,11 @@ UPDATE FROM USER — Fri Dec 11, 2026 ~6:36 PM America/Chicago
 SANE exam reference / number: 202600115890 (user first reported as SANE #)
 Douglas County case number (per user Fri Dec 11, 2026 ~7:05 PM CT): 202600115890
   NOTE: same number given for SANE and case — treat as official case # until detective says otherwise.
-Victims assistance: Carrie, Douglas County Sheriff's Office; case turning over to a deputy/detective
-Detective named earlier: Dave Jogens (spelling unconfirmed — may be Jorgens / Jorgensen)
+Victims Assistance: Carrie, Douglas County Sheriff's Office
+Detective: Dave Jorgens (spelling confirmed by user Fri Dec 11, 2026 ~7:26 PM CT)
 Victims rights: referenced
 "PA": DISREGARD (user said disregard)
-Action: use case # 202600115890 on all follow-ups; confirm with assigned deputy that SANE kit is tied to this number.
+Action: use case # 202600115890 on all follow-ups; Detective Jorgens + Carrie VA.
 
 UPDATE Fri Dec 11, 2026 ~6:43 PM CT:
 - He (Dave Jogens / intake) will contact the detective.
@@ -46,12 +46,10 @@ UPDATE Fri Dec 11, 2026 ~6:43 PM CT:
   Colorado_Crime_Victim_Rights_CDPS.pdf (state DCJ booklet)
 - Douglas County Victim Assistance Unit: (303) 660-7561
 - DCSO Victim Assistance advocate line also listed: (303) 660-7535
-- Contact named by user Fri Dec 11, 2026 ~7:00 PM CT: Carrie, Douglas County Sheriff's Office
-  (role unconfirmed — likely victim assistance / advocate; get title, direct number, case #)
-- Fri Dec 11, 2026 ~7:01–7:07 PM CT: Case # 202600115890; turned over to a deputy/detective (name TBD).
-  Preservation: tonight or Monday (not confirmed sent yet). Detective should reach out.
-  Carrie: call non-emergency 303-660-7500 if you need anything.
-  ACTION: wait for detective; use case # on all follow-ups; Hinzman preservation email still useful.
+- Carrie = Victims Assistance, Douglas County Sheriff's Office; call 303-660-7500 if needed.
+- Detective Dave Jorgens = detective on the case (user-confirmed spelling).
+- Case # 202600115890. Preservation: tonight or Monday (not confirmed sent yet).
+- ACTION: wait for Detective Jorgens; use case # on all follow-ups; Hinzman preservation email still useful.
 
 ================================================================
 1) POLICE CALL SCRIPT (read this)
