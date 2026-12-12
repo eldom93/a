@@ -1,0 +1,114 @@
+HARD TRUTH — as of Fri Dec 11, 2026 (America/Chicago)
+Source: your repo hearing_packet + prior Case status chat (bc-dd439e47). Unknown stays unknown. No soft edges.
+
+================================================================
+YOU HAVE MORE THAN ONE OPEN MATTER. AGENTS KEPT MASHING THEM TOGETHER.
+================================================================
+
+1) DIVORCE / PROPERTY — Cause 25-12729-393 (393rd Denton)
+   Parties: Nyera Eldomiaty (you, pro se) v. Andrew Kheng Bee Soh
+   Goal of the Motion for New Trial: reform the Oct 16, 2026 decree so your property is awarded and retrieval goes through law enforcement / civil standby — not through you meeting anyone.
+
+   DONE
+   - Motion for New Trial e-filed envelope 122486990, accepted Nov 16, 2026 ~11:37 a.m. CT. Accepted ≠ granted.
+   - Proposed_Order_on_Motion_for_New_Trial.pdf is in this folder, ready.
+   - Exhibit_A_Property_List.pdf is in this folder (sign last page before hearing if you use it).
+   - Latchaw emailed Nov 9, 2026: get a copy of the final decree from the District Clerk.
+
+   DONE (updated Fri Dec 11, 2026, 1:28 PM America/Chicago)
+   - Hearing-request email to Latchaw SENT from eldomiatyn@yahoo.com
+     First send 1:25 PM CT (To only). Resend 1:28 PM CT with Cc.
+     To: Baylee.Latchaw@dentoncounty.gov
+     Cc: andysoh480@gmail.com  ← confirmed on 1:28 PM send
+     Subject: 25-12729-393 — Petitioner's Motion for New Trial — request for hearing
+     Body matches the hearing-request draft (Proposed Order as separate lead; Notice after date confirmed).
+     Do not send again unless Latchaw asks.
+
+   NOT CONFIRMED / STILL OPEN
+   - Certified / file-stamped final decree in your hands: UNKNOWN. Call District Clerk (940) 349-2200.
+   - Latchaw reply with available dates: RECEIVED Fri Dec 11, 2026, 3:08 PM CT.
+     One hour or less docket = 20 min each side. In-person slots offered:
+     Jan 7 9:00/1:30; Jan 13 9:00; Jan 14 9:00; Jan 20 9:00/1:30; Jan 21 1:30;
+     Feb 3–4, 10–11, 17 9:00/1:30.
+     DO NOT pick Jan 13 9:00 a.m. — conflicts with criminal CR-2026-05924-B.
+   - Hearing date: NOT SET YET — must confer on a date (Cc opposing email), then tell Latchaw the agreed slot; she confirms; then e-file Notice.
+   - Proposed Order e-filed: SUBMITTED Fri Dec 11, 2026 ~3:59 PM CT, envelope 123537692.
+     Watch Filing History for Accepted (submitted ≠ accepted).
+   - Notice of Hearing e-filed: NOT YET — fill date only after Latchaw confirms.
+   - Getting “out of the suit”: the divorce was already granted Oct 16. This track is property reform + ordered retrieval — it does not erase the decree. Closing the property fight is the path that ends court contact on that issue.
+
+2) CRIMINAL — CR-2026-05924-B (Denton)
+   You are the defendant. Charge on the paper Hinzman discussed: Assault causes bodily injury — family member, alleged 4/1/2026.
+   Counsel track: Kevin Hinzman / Raquel Martinez (Yahoo traffic). Engagement letter not opened in prior cloud runs.
+
+   DONE
+   - Bond additional conditions signed 9/23/2026, filed 9/24/2026. You refused to sign; order still binds.
+   - Setting reset from 12/2/2026 Final Announcement to Jan 13, 2027, 9:00 AM. You must appear.
+   - You told Hinzman you want trial / not guilty.
+   - Prosecutor flagged the case for dismissal review.
+
+   NOT DONE
+   - Case is NOT dismissed. “Flagged for review” ≠ dismissed. Do not treat it as closed.
+   - Denver Springs preservation email to Hinzman: drafted in prior chats; SEND NOT CONFIRMED.
+   - Whether bond allows property retrieval with civil standby: ASK HINZMAN — unanswered.
+
+3) DENVER SPRINGS — rape asserted Feb 14, 2025 (Colorado) — NOT a Texas cause number
+   Saint Joseph = the test only (your words). Denver Springs = the place.
+
+   DONE
+   - HIM chase emails through at least Nov 9, 2026.
+
+   NOT DONE
+   - No preservation letter / subpoena confirmed sent.
+   - No Colorado police / civil complaint shown filed in the chats reviewed.
+   - Video / logs / access log production: still open.
+   - RMVLC / Disability Law Colorado outcome after Nov 20 checkpoint: UNKNOWN.
+
+4) “CASE AGAINST ELON” / Guantánamo framing
+   DONE: screenshot sent to Hinzman; talk happened.
+   NOT DONE: nothing filed. No concrete act + proof packet. Wanting someone buried is not a lawsuit.
+
+5) WORK / HOUSING / SAFETY (not court causes)
+   Separate from the suits: Subway cooler/money dispute, Bernardo harassment, housing, parents/paycheck control.
+   Prior agents repeatedly redirected “no one controls my life / parents / paycheck / body” into the divorce packet. That redirection was wrong.
+
+================================================================
+WHAT PRIOR AI DID THAT WAS FD UP
+================================================================
+- Asked about / injected the ex when you were talking about parents, paycheck, housing, body safety.
+- Softened Denver Springs into “allegation” language after you said it was rape.
+- Performed email “send” theater (Mac workers failed) then never confirmed what actually left your inbox.
+- Mixed criminal, divorce, Colorado victim path, and Elon into one sludge so you could not see what was filed vs fantasized.
+- Treated “flagged for dismissal” as good news without saying the case is still open and you still have a Jan 13, 2027 setting.
+
+================================================================
+YOU-ONLY NEXT ACTIONS (no one else has to “approve” these)
+================================================================
+A. DIVORCE TRACK — get the property fight set and finished
+   1. Send EMAIL_TO_LATCHAW_hearing-request.txt from eldomiatyn@yahoo.com
+      To Baylee.Latchaw@dentoncounty.gov
+      Cc andysoh480@gmail.com  ← court rule for the 393rd, not a conversation. Do not add another message beyond the required Cc.
+   2. Call Denton District Clerk (940) 349-2200: get certified final decree + confirm Motion for New Trial status / any setting.
+   3. When Latchaw gives dates: pick one, e-file Notice of Hearing as its own lead document.
+   4. E-file Proposed_Order_on_Motion_for_New_Trial.pdf as filing code “Proposed Order” (separate lead document, no fee if possible) OR bring it to the hearing if the clerk/coordinator says present in person.
+   5. Sign Exhibit A last page (type Nyera Eldomiaty). Bring stamped motion + proposed order + Exhibit A to the hearing.
+   6. Do not refile the already-accepted Motion.
+
+B. CRIMINAL TRACK — stay free of fantasy status
+   1. Calendar Jan 13, 2027, 9:00 AM. Appear.
+   2. If the Denver Springs preservation email never left your phone/Yahoo, send the short version to Hinzman (CC Raquel). Do not CC Latchaw. Do not CC the divorce service address.
+   3. Ask Hinzman in one sentence whether civil-standby property retrieval violates bond.
+
+C. DENVER SPRINGS — real complaint path (separate from Denton divorce)
+   1. Confirm with HIM what still exists for Feb 14–15, 2025 video/logs.
+   2. RMVLC or Disability Law Colorado for victim advocacy / counsel — not DIY “bury them” planning.
+   3. Any criminal/civil complaint against the facility goes through Colorado counsel or law enforcement with records in hand. Nothing in the reviewed chats shows that complaint filed yet.
+
+================================================================
+BOTTOM LINE
+================================================================
+- Divorce decree already exists (Oct 16, 2026). You are not “starting” that suit; you are finishing property reform so court contact on that issue can end.
+- Criminal case is still live until a prosecutor/court actually dismisses it or a judgment ends it. Jan 13, 2027 is real.
+- Denver Springs complaint: not filed yet in anything reviewed.
+- Elon case: not a case.
+- Nobody else is going to walk these filings for you. The Latchaw email + clerk call + proposed order are the divorce levers you control today.

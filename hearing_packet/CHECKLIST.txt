@@ -1,17 +1,27 @@
 What is ready
-1. EMAIL_TO_LATCHAW_hearing-request.txt
-   Send tomorrow from eldomiatyn@yahoo.com.
-   To: Baylee.Latchaw@dentoncounty.gov
-   Cc: andysoh480@gmail.com
-   Do not add another message to Andrew.
+1. EMAIL_TO_LATCHAW_hearing-request.txt — SENT (with required Cc)
+   First send: Fri Dec 11, 2026, 1:25 PM CT (To Latchaw only).
+   Resend with Cc: Fri Dec 11, 2026, 1:28 PM CT
+   Latchaw replied 3:08 PM CT with available dates (20 min/side, in person).
 
-2. Proposed_Order_on_Motion_for_New_Trial.pdf
-   After the Latchaw email, e-file this as a Proposed Order into 25-12729-393.
-   Filing code: Proposed Order (or Order) if that code appears.
-   eFile and Serve. Same service contacts. Waiver. Public / does not contain sensitive data.
-   Do not file it tonight.
+1b. EMAIL_CONFER_hearing-date.txt — SENT Fri Dec 11, 2026, 4:09 PM CT
+   To: andysoh480@gmail.com only (no Latchaw).
+   Proposed: January 14, 2027 at 9:00 a.m. (not Jan 13 9:00 — criminal conflict).
+   Waiting on confer reply.
 
-3. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
+1c. EMAIL_TO_LATCHAW_confirm-date.txt — NOT YET
+   After confer reply: Reply all to Latchaw to lock the date, then e-file Notice.
+
+2. Notice_of_Hearing_Motion_for_New_Trial.pdf (and .txt)
+   After Latchaw confirms a date/time: fill the blanks, then e-file as its own lead document.
+   Filing code: Notice of Hearing (or Notice). eFile and Serve.
+
+3. Proposed_Order_on_Motion_for_New_Trial.pdf — SUBMITTED Fri Dec 11, 2026 ~3:59 PM CT
+   Envelope #123537692 into 25-12729-393. Filing code: Proposed Order. eFile and Serve. Public.
+   Watch Filing History until status = Accepted (submitted ≠ accepted yet).
+   Keep a copy; bring stamped copy to the hearing if needed.
+
+4. Exhibit_A_Property_List.pdf  (updated Sun Nov 22, 2026: item-level list; each shoe named; Marciano Guess dress; Tory Burch sandals; each hanging garment; Dawn Powerwash; Gently Soap; Xbox not claimed; retrieval is Frisco; do not group as makeup or as shoes)
    Sign the last page (type Nyera Eldomiaty).
    Keep A-1 through A-9 as the earlier photos.
    Number IMG_0442 through IMG_0534 as A-10 and following, then the Nov 22 set, then folder 7, then New Folder With Items, then Archive.zip.
@@ -21,9 +31,15 @@ What is ready
    Do not claim apartment stove, refrigerator, shower, tub, toilet bowls, or door hardware.
    Do not group bathroom products as "makeup." Each bottle, tube, jar, case, and tool is listed.
 
-4. Already done — do not refile
+5. Already done — do not refile
    File-stamped Motion_for_New_Trial_25-12729-393 (7).pdf
    Envelope 122486990, accepted 11/16/2026 11:37 a.m. CST.
+
+6. HARD_TRUTH_STATUS.txt
+   Straight status of every open matter. Read that before asking an AI to “catch you up.”
+
+Also call
+- Denton District Clerk (940) 349-2200: certified final decree + Motion for New Trial status / hearing date.
 
 Bring to the hearing
 - File-stamped motion
@@ -37,3 +53,8 @@ Do not bring
 - Shelter papers
 - Police reports
 - Anything with your confidential address
+
+Criminal track (separate) — do not mix into divorce filings
+- CR-2026-05924-B setting: Jan 13, 2027, 9:00 AM — appear
+- Flagged for dismissal review ≠ dismissed
+- Hinzman only for criminal; do not CC Latchaw on Hinzman emails
