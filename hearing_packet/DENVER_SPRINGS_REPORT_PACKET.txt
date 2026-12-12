@@ -29,13 +29,14 @@ DO NOT: mix this into Denton divorce e-file 25-12729-393. Separate track.
 ================================================================
 UPDATE FROM USER — Fri Dec 11, 2026 ~6:36 PM America/Chicago
 ================================================================
-SANE exam reference / number: 202600115890
-Victims assistance: involved / referenced
-Detective named: Dave Jogens (spelling unconfirmed — may be Jorgens / Jorgensen)
+SANE exam reference / number: 202600115890 (user first reported as SANE #)
+Douglas County case number (per user Fri Dec 11, 2026 ~7:05 PM CT): 202600115890
+  NOTE: same number given for SANE and case — treat as official case # until detective says otherwise.
+Victims assistance: Carrie, Douglas County Sheriff's Office; case turning over to a deputy/detective
+Detective named earlier: Dave Jogens (spelling unconfirmed — may be Jorgens / Jorgensen)
 Victims rights: referenced
 "PA": DISREGARD (user said disregard)
-Action: give SANE # 202600115890 to Douglas County detective; ask victims assistance advocate
-      callback; confirm detective name spelling and case number in writing.
+Action: use case # 202600115890 on all follow-ups; confirm with assigned deputy that SANE kit is tied to this number.
 
 UPDATE Fri Dec 11, 2026 ~6:43 PM CT:
 - He (Dave Jogens / intake) will contact the detective.
