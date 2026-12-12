@@ -37,6 +37,15 @@ Victims rights: referenced
 Action: give SANE # 202600115890 to Douglas County detective; ask victims assistance advocate
       callback; confirm detective name spelling and case number in writing.
 
+UPDATE Fri Dec 11, 2026 ~6:43 PM CT:
+- He (Dave Jogens / intake) will contact the detective.
+- User told him about SANE and what she told the doctor — appropriate; stay consistent.
+- Victims rights pamphlets saved in hearing_packet:
+  Colorado_Victims_Rights_Brochure.pdf (2026 VOI brochure)
+  Colorado_Crime_Victim_Rights_CDPS.pdf (state DCJ booklet)
+- Douglas County Victim Assistance Unit: (303) 660-7561
+- DCSO Victim Assistance advocate line also listed: (303) 660-7535
+
 ================================================================
 1) POLICE CALL SCRIPT (read this)
 ================================================================
