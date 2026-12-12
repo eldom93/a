@@ -48,9 +48,10 @@ UPDATE Fri Dec 11, 2026 ~6:43 PM CT:
 - DCSO Victim Assistance advocate line also listed: (303) 660-7535
 - Sophie = 911 / non-emergency dispatch line (303-660-7500) — not the detective.
 - Carrie = Victims Assistance, Douglas County Sheriff's Office; call 303-660-7500 if needed.
-- Detective Dave Jorgens = detective on the case (user-confirmed spelling).
+- Detective Dave Jorgens = detective who called the user and took the statement on case #202600115890
+  (that is how we know he is the detective on the case).
 - Case # 202600115890. Preservation: tonight or Monday (not confirmed sent yet).
-- ACTION: wait for Detective Jorgens; use case # on all follow-ups; Hinzman preservation email still useful.
+- ACTION: follow up with Detective Jorgens / 303-660-7500 using case #; Hinzman preservation email still useful.
 
 ================================================================
 1) POLICE CALL SCRIPT (read this)
